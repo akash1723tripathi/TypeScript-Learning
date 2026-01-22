@@ -31,3 +31,10 @@ function newFun():void {}
 
 //union types -- when a variable can hold multiple types
 let unionType : number | string | null
+
+
+//type inference -- typescript automatically infers the type based on the assigned value
+let inferredType = 25  // inferred as number
+
+// annotation -- to create a new name for a type 
+let c:number;
