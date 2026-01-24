@@ -38,3 +38,13 @@ let inferredType = 25  // inferred as number
 
 // annotation -- to create a new name for a type 
 let c:number;
+
+
+//Type assertion -- to override the inferred type
+let someValue: unknown = "this is a string"
+someValue as string  // asserting as string
+(<string>someValue)  // another way of asserting as string
+
+//Non-null assertion operator -- to tell typescript that the value is not null or undefined
+let someValue1 : string | null = "hello"
+// someValue1!  // using ! to assert that it is not null

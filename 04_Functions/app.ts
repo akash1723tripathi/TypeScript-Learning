@@ -38,6 +38,7 @@ function abc(a:number,b:string):string;
 
 // second parameter is optional -- this will help in  avoiding error
 function abc(a:any,b?:any):any{
+      //Type-narrowing
       if(typeof a === "number" && b===undefined){
             return a*2;
       }
