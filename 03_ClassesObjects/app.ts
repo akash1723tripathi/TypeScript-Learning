@@ -80,3 +80,19 @@ class hero{
 }
 
 console.log(hero.version);
+
+
+//abstract classes -- can`t be instantiated directly, meant to be inherited
+abstract class Animal{
+      abstract makeSound():void; //abstract method -- no implementation
+
+      move():void{
+            console.log("Moving along...");
+      }    
+}
+
+class Dog extends Animal{
+      makeSound():void{
+            console.log("Bark bark");
+      }
+}

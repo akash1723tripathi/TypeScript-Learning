@@ -75,5 +75,16 @@ class hero {
     }
 }
 console.log(hero.version);
+//abstract classes -- can`t be instantiated directly, meant to be inherited
+class Animal {
+    move() {
+        console.log("Moving along...");
+    }
+}
+class Dog extends Animal {
+    makeSound() {
+        console.log("Bark bark");
+    }
+}
 export {};
 //# sourceMappingURL=app.js.map
